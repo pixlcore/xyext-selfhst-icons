@@ -1,6 +1,6 @@
 {
 	"name": "@pixlcore/xyext-selfhst-icons",
-	"version": "1.0.2",
+	"version": "1.0.3",
 	"description": "Adds the selfh.st icon pack into the xyOps workflow automation system.",
 	"author": "PixlCore <support@pixlcore.com>",
 	"homepage": "https://github.com/pixlcore/xyext-selfhst-icons",
@@ -19,7 +19,7 @@
 		"selfhst"
 	],
 	"dependencies": {
-		"@iconify-icons/selfhst": "^2.0.11"
+		"@iconify-icons/selfhst": "^2.0.20"
 	},
 	"publishConfig": {
 		"access": "public"
